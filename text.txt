@@ -1,0 +1,6 @@
+function deposit(){
+    return 1;
+}
+const deposit = () => {
+    return 1;
+ }
